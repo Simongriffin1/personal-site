@@ -2848,7 +2848,7 @@ class Component extends DCLogic {
       blurb: "I'm a 22 year old interested in too many things, and I spend too much time thinking about them. Ideas are meaningless unless they enable, inform, or inspire action in the world outside of one's mind. I have chosen to share some of those ideas here, in order to keep track of them, share them for feedback, revisit them, and refine them into ways to be a better man, live a better life, and build a better world.",
       current: "Developing quantum-computing methods to redefine biomarkers and map disease states, so clinical data can be read at a resolution we currently throw away.",
 people: ["Viktor Frankl", "Phil Knight", "Nobu Matsuhisa", "Scott Galloway", "William Shakespeare", "James Dyson", "Chris Williamson", "Alex Hormozi", "Michael Jordan", "Theodore Roosevelt", "Marcus Aurelius", "Plato", "Ibn Khaldun", "Sigmund Freud", "Confucius", "J.K. Rowling", "Richard Feynman", "Henry David Thoreau", "Mark Twain", "Charlie Munger", "Seneca"],
-      peopleNote: "No list could include every mentor who has shaped my life. These are the public figures who have.",
+      peopleNote: "“There is no such thing as an original idea” - Mark Twain. Most of my ideas have been taken from the inspiration of others before me, intentionally or unintentionally. In too many instances, I am unable to attribute the art to the original artist. Here is a list of some of the people that have most strongly shaped my view of the world.",
       background: [
         "I'm Simon. I studied molecular engineering and economics at the University of Chicago, and graduated in 2026.",
         "I'm most interested in biology, and in how computers can help us understand it and change it. I like problems where science, engineering, and business all have to work together before anything useful reaches people.",
@@ -2863,7 +2863,7 @@ people: ["Viktor Frankl", "Phil Knight", "Nobu Matsuhisa", "Scott Galloway", "Wi
       tabs: [
         { id: "writings", n: "I", label: "Writings", subs: [ { id: "essays", label: "Essays", src: "essays", kind: "list" }, { id: "creative", label: "Creative Writing", src: "creative", kind: "list", showTag: true } ] },
         { id: "inspirations", n: "II", label: "Inspirations", subs: [ { id: "people", label: "People", kind: "people" }, { id: "quotes", label: "Quotes", kind: "quotes" }, { id: "art", label: "Art", kind: "art" }, { id: "reading", label: "Reading", kind: "reading" } ] },
-        { id: "ideas", n: "III", label: "Ideas", subs: [ { id: "theses", label: "Theses", src: "theses", kind: "list", showTag: true }, { id: "projects", label: "Projects", src: "projects", kind: "list", project: true }, { id: "questions", label: "Questions", src: "questions", kind: "questions" } ] },
+        { id: "ideas", n: "III", label: "Ideas", subs: [ { id: "theses", label: "Theses", src: "theses", kind: "list", showTag: true }, { id: "projects", label: "Projects", src: "projects", kind: "list", project: true } ] },
         { id: "who", n: "IV", label: "Who Am I", subs: [ { id: "background", label: "Background", kind: "text", body: "background" }, { id: "story", label: "My Story", kind: "text", body: "story" } ] }
       ],
       sections: [
@@ -3320,44 +3320,6 @@ people: ["Viktor Frankl", "Phil Knight", "Nobu Matsuhisa", "Scott Galloway", "Wi
             "The first real research I did was disorienting for this reason. Months would pass with no signal at all. I kept reaching for a grade that wasn't coming and reading the silence as failure.",
             "Patience, it turns out, is the ability to keep working well inside a loop that won't close on your schedule. I'm still learning it. I suspect I will be for a long time."
           ]}
-        ]},
-        { id: "questions", n: "05", label: "Questions Worth Asking", short: "Questions", kind: "questions", desc: "Open questions I don't have answers to — about the field and about being a person. I think they're worth holding even while unsolved.", count: "6 open", date: "", latest: "On measurement, mechanism, and meaning", items: [
-          { cat: "Agency", q: "How much of what you call 'who I am' is a choice you're still making, and how much is just the accumulated momentum of choices you've stopped questioning?" },
-          { cat: "Quantum", q: "Quantum systems are the only computers that natively speak the language of molecules — so why do we keep asking them to do our linear algebra instead of simply asking them to be the molecule?" },
-          { cat: "AI & Drug Design", q: "If a model can predict a drug's effect without any mechanism we can state in words, is mechanistic understanding a requirement for medicine or just a comfort we're used to?" },
-          { cat: "Foundation Models", q: "Language scaling laws assumed roughly i.i.d. text scraped from a world that already existed. Biological data is sparse, batch-confounded, and mostly describes correlation, not intervention — so does 'scale the model' even make sense as a strategy here, or are we importing a recipe that only worked because of what language happened to be?" },
-          { cat: "Desire", q: "What is the purpose of desire in our lives?" },
-          { cat: "Trust", q: "How do you truly know you can trust someone?" },
-          { cat: "Regret", q: "What are the things in life we will regret spending our time doing? What will we regret never trying? What are the regrets we are willing to live with?" }
-        ] },
-{ id: "creative", n: "06", label: "Creative Writing", short: "Creative", kind: "article", desc: "Fiction and fragments I have no professional reason to write.", count: "6 pieces", date: "2026.06", latest: "The River in October", items: [
-          { title: "Ware Tada Taru Wo Shiru", date: "2026.07", read: "poem", tag: "poem", summary: "A poem on the Japanese phrase 'I only know what is enough' — everything you need, you already have.", body: [
-            "The moon does not reach for more sky. / It is full, and then it empties, / and calls neither shape a failure. / The boatman does not row toward the sun — / he only points the bow, and lets the river do / what rivers have always done. / Somewhere a bell in a red temple / has been rung the same way for a thousand years, / and it has never once asked to be a different bell. / Ware tada taru wo shiru: / I only know what is enough — / not because I have stopped wanting, / but because I finally looked down / and found both hands already full."
-          ]},
-          { title: "Something You Get to Live", date: "2026.07", read: "poem", tag: "poem", summary: "On measuring a life by what you survived versus what you actually lived.", body: [
-            "somewhere along the way we started believing / our worth could be measured in promotions, / in calendars, in unread messages, / but the trees don't apologize for standing still in winter, / the moon doesn't rush to become full, / maybe your life was never supposed to be / a list of things you survived. / maybe it was meant to be / something you actually got to live"
-          ]},
-          { title: "The River in October", date: "2026.06", tag: "fiction", summary: "After Hemingway. A man, a river, and the thing his father left him.", body: [
-            "The water was low and clear and very cold and he could see the fish holding in the seam below the rock. He had caught nothing all morning and he was glad of it. It was enough to stand in the river.",
-            "His father had taught him here. The old man was dead now and the teaching was the part that was left and it was enough. He worked the line out slowly, the way he had been shown, and he did not hurry it. Hurrying was how you lost things. He had learned that too, and later than he should have.",
-            "The trout took on the third drift. He felt it and did not strike too hard. He brought it in against the current and held it in his hands in the water and looked at it. It was a good fish. He turned it into the current and opened his hands and it was gone, back down to the seam by the rock.",
-            "He did not need to keep it. He stood a while longer with the cold coming up through his legs and the light going flat on the water. Then he reeled in and waded to the bank. He had what he came for. The keeping had never been the point, and it had taken him most of his life to know it."
-          ]},
-          { title: "Be the Man Younger You Needed", date: "2026.05", tag: "prose", summary: "A letter to the kid who was waiting for someone to show up.", body: [
-            "Somewhere back there is a younger version of you who lay awake wishing an adult would walk in — someone steady, someone who'd seen it before, who would say it was going to be alright and mean it. No one came, or not enough of them did. So you learned to wait, and waiting quietly became a way of living.",
-            "Here is the part nobody tells you: the person you were waiting for was always going to be you. Not a rescuer. You, a little further down the road, turning around. Every promise you keep to yourself is you walking back into that room.",
-            "So be him. Be the one who shows up early, who doesn't flinch, who is gentle with the frightened parts and firm with the lazy ones. Do the thing the kid couldn't do alone. He's still watching — and for once, somebody came."
-          ]},
-          { title: "Icarus, Laughing", date: "2026.04", read: "poem", tag: "poem", summary: "On the way down, he was the only one who had flown.", body: [
-            "They told the story wrong. / They made it a warning — / the boy, the wax, the sun, / the long humiliating fall, / as if the lesson were: stay low.",
-            "But look at his face. / He is laughing. / Not because he forgot the sea / rising up to meet him, / but because for one bright hour / he was higher than his father, / higher than the warning, / higher than every careful man / who only ever walked.",
-            "To fall, you understand, / you must first have soared. / The ones who never crash / are the ones who never left the ground — / and they will tell his story / for the rest of their safe, / earthbound lives."
-          ]},
-          { title: "Dance in the Rain", date: "2026.01", read: "prose", tag: "prose", summary: "On not waiting for the storm to pass.", body: [
-            "You keep promising yourself you'll start living once it clears — after the deadline, after the diagnosis, after the season of being too much and not enough. You are waiting for the rain to stop the way a man waits for a bus that was cancelled years ago.",
-            "It is not going to stop. That's the part worth saying plainly. There is no version of a life with the weather removed; the storms are not interruptions of the thing, they are the thing, the way the low notes are not interruptions of the song.",
-            "So go out in it. Get the one good dance in while it pours — not because the rain is kind, it isn't, but because you were never going to get a dry day, and the music is already playing, and you are, for now, still here to move."
-          ]},
         ]},
         { id: "quotes", label: "Quotes", kind: "quotes", cats: ["Discipline", "Ambition", "Action & Fear", "Suffering & Meaning", "The Mind", "Character", "Learning", "Work & Leadership", "People", "Faith", "Life & Time"], quotes: [
           ["Fools are always preparing to start", "Epictetus", 2],
